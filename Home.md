@@ -1,1 +1,1 @@
-Welcome to the trimou wiki!
+* [FAQ](https://github.com/trimou/trimou/wiki/FAQ)
