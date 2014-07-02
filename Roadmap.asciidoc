@@ -1,0 +1,23 @@
+= Roadmap
+
+== 1.6.x
+
+[cols="1,1,2" options="header"]
+|===
+|Version
+|Planned release date
+|Important notes
+
+|1.6.1
+|2014-07-11
+|Bugfix release - fix resource leak https://github.com/trimou/trimou/issues/36[#36]
+
+|1.6.2
+|2014-??-??
+|
+
+|===
+
+== 1.5.x
+
+No release planned so far.
