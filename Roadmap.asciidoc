@@ -9,7 +9,7 @@
 |Important notes
 
 |1.6.1
-|2014-07-11
+|2014-07-15
 |Bugfix release - fix resource leak https://github.com/trimou/trimou/issues/36[#36]
 
 |1.6.2
