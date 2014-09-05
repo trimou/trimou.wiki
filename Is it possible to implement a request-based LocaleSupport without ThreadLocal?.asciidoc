@@ -1,0 +1,18 @@
+At the moment, it's not. Or at least I'm not aware of any solution. +LocaleSupport.getCurrentLocale()+ simply does not have any rendering context information available. In any case, a template is rendered in one thread so it should be safe to use ThreadLocal variable to store the current Locale, e.g. something like:
+
+[source,java]
+----
+static final ThreadLocal<Locale> LOCALE = new ThreadLocal<Locale>();
+
+String render(Locale currentLocale, Mustache mustache) {
+  try {
+    LOCALE.set(currentLocale);
+    // LocaleSupport takes the current Locale from the ThreadLocal variable
+    return mustache.render(null);
+  } finally {
+    LOCALE.remove();
+  }
+}
+----
+
+This should be fixed in the next major version (possibly 2.0).
