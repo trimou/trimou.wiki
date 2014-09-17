@@ -1,19 +1,21 @@
 = Roadmap
 
-== 1.6.x
-
 [cols="1,1,2" options="header"]
 |===
 |Version
 |Planned release date
 |Important notes
 
+|1.7.0
+|2014-11-??
+|-
+
 |1.6.2
-|2014-09-15
+|2014-09-18 (was 2014-09-15)
 |Fix for #42, choose and switch helpers
 
+|1.5.x
+|No release planned so far
+|-
+
 |===
-
-== 1.5.x
-
-No release planned so far.
