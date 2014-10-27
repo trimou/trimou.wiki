@@ -1,5 +1,7 @@
 = Roadmap
 
+https://github.com/trimou/trimou/releases
+
 [cols="1,1,2" options="header"]
 |===
 |Version
@@ -7,12 +9,12 @@
 |Important notes
 
 |1.7.0
-|2014-11-??
+|2014-11-03
 |-
 
-|1.6.2
-|2014-09-18 (was 2014-09-15)
-|Fix for #42, choose and switch helpers
+|1.6.x
+|No release planned so far
+|-
 
 |1.5.x
 |No release planned so far
