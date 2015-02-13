@@ -9,7 +9,7 @@ https://github.com/trimou/trimou/releases[Previous releases]
 |Important notes
 
 |1.7.2
-|2015-02-13
+|2015-02-16
 |https://github.com/trimou/trimou/issues/50[#50]
 
 |1.6.3
