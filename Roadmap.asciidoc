@@ -8,12 +8,16 @@ https://github.com/trimou/trimou/releases[Previous releases]
 |Planned release date
 |Important notes
 
+|1.8.0
+|2015-05-29
+|https://github.com/trimou/trimou/issues/60[#60], https://github.com/trimou/trimou/issues/61[#61], https://github.com/trimou/trimou/issues/62[#62], https://github.com/trimou/trimou/issues/63[#63], https://github.com/trimou/trimou/issues/64[#64]
+
 |1.7.3
-|2015-03-27
-|https://github.com/trimou/trimou/issues/57[#57], https://github.com/trimou/trimou/issues/58[#58]
+|2015-??-??
+|https://github.com/trimou/trimou/issues/60[#60], https://github.com/trimou/trimou/issues/64[#64]
 
 |1.6.3
-|2015-??-??
+|java.util.HashMap.entrySet()
 |https://github.com/trimou/trimou/issues/48[#48]
 
 |1.5.x
