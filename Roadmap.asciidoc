@@ -17,7 +17,7 @@ https://github.com/trimou/trimou/releases[Previous releases]
 |https://github.com/trimou/trimou/issues/60[#60], https://github.com/trimou/trimou/issues/64[#64]
 
 |1.6.3
-|java.util.HashMap.entrySet()
+|No release planned so far
 |https://github.com/trimou/trimou/issues/48[#48]
 
 |1.5.x
