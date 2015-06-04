@@ -8,15 +8,15 @@ https://github.com/trimou/trimou/releases[Previous releases]
 |Planned release date
 |Important notes
 
-|1.8.0
-|2015-05-29
-|https://github.com/trimou/trimou/issues/60[#60], https://github.com/trimou/trimou/issues/61[#61], https://github.com/trimou/trimou/issues/62[#62], https://github.com/trimou/trimou/issues/63[#63], https://github.com/trimou/trimou/issues/64[#64]
+|1.8.1
+|2015-??-??
+|-
 
-|1.7.3
+|1.7.x
 |No release planned so far
 |https://github.com/trimou/trimou/issues/60[#60], https://github.com/trimou/trimou/issues/64[#64]
 
-|1.6.3
+|1.6.x
 |No release planned so far
 |https://github.com/trimou/trimou/issues/48[#48]
 
