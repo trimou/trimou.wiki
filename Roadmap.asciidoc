@@ -9,8 +9,8 @@ https://github.com/trimou/trimou/releases[Previous releases]
 |Important notes
 
 |1.8.2
-|No release planned so far
-|-
+|2015-09-11
+|https://github.com/trimou/trimou/issues/72[#72]
 
 |1.7.x
 |No release planned so far
