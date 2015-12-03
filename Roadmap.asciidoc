@@ -8,9 +8,9 @@ https://github.com/trimou/trimou/releases[Previous releases]
 |Planned release date
 |Important notes
 
-|1.8.2
-|2015-09-11
-|https://github.com/trimou/trimou/issues/72[#72], https://github.com/trimou/trimou/issues/75[#75]
+|1.8.3
+|2015-12-11
+|Nested templates
 
 |1.7.x
 |No release planned so far
