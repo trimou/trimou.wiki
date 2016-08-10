@@ -8,9 +8,14 @@ https://github.com/trimou/trimou/releases[Previous releases]
 |Planned release date
 |Important notes
 
-|1.8.3
-|2015-12-11
-|Nested templates
+
+|2.0.2
+|2016-09-09
+|FormatHelper - a simple printf-style format helper
+
+|1.8.5
+|No release planned so far
+|-
 
 |1.7.x
 |No release planned so far
