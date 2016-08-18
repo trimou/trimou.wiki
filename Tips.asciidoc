@@ -1,0 +1,50 @@
+# Tips
+
+## Iteration
+
+### Maps
+
+It's easy to iterate over `Map` entries:
+
+    {{#each myMap.entrySet}}
+      {{key}}:{{value}}
+    {{/each}}
+
+### Multiple iterable objects
+
+`each` helper could be also used to iterate over multiple objects:
+
+    {{! First iterate over myList and then iterate over myArray}}
+    {{#each myList myArray}}
+      {{this}} {{! prints toString() of each element}}
+    {{/each}}
+
+### Metadata
+
+Inside each loop iteration metadata are available:
+
+* `index` - returns the index of the current element, the first element has index 1
+* `position` - returns the position of the current element, the first element has position 0 
+* `hasNext` - returns `true` if the iteration has more elements
+* `isFirst` - returns `true` for the first iteration
+* `isLast` - returns `true` for the last iteration
+* `isOdd` - return `true` if the current index is odd
+* `isEven` - returns `true` if the current index is even
+* `indexParity` - returns the current index parity, e.g. `"odd"` or `"even"`
+
+You can get the metadata:
+----
+{{#each myList}}{{index}}:{{this}}{{/each}}
+----
+
+Or using the alias for iteration metadata (in case of conflicts with element properties):
+---- 
+{{#each myList}}{{iter.index}}:{{this}}{{/each}}
+----
+
+It's also possible to supply an iteration value alias to avoid these conflicts:
+----
+{{#each items as='item'}}
+  {{position}}{{item.name}}
+{{/each}}
+----
