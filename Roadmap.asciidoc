@@ -9,9 +9,9 @@ https://github.com/trimou/trimou/releases[Previous releases]
 |Important notes
 
 
-|2.1.0
-|2016-10-07
-|https://github.com/trimou/trimou/issues/91[#91], FormatHelper - a simple printf-style format helper
+|2.1.1
+|2016-12-??
+|-
 
 |2.0.2
 |No release planned so far
