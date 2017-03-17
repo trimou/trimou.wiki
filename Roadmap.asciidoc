@@ -8,9 +8,9 @@ https://github.com/trimou/trimou/releases[Previous releases]
 |Planned release date
 |Important notes
 
-̈́|2.2.0
-|2017-03-10
-|Spring MVC 4, Spring Boot
+̈́|2.2.1
+|No release planned so far
+|-
 
 |2.1.1
 |No release planned so far
