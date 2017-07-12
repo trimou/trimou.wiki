@@ -1,6 +1,10 @@
 == How to render a template with braces delimiters?
 E.g. if you render a template for AngularJS application which makes use of the same delimiters as Mustache does. Basically there are five ways to do it.
 
+____
+NOTE: Since version 2.2.1 a new built-in helper https://github.com/trimou/trimou/blob/master/core/src/main/java/org/trimou/handlebars/TagHelper.java#L33[TagHelper] could be used.
+____
+
 === 1. Set custom delimiters
 Change the delimiters for the whole template or for every braces delimiters in your template. I find this a little bit cumbersome and ugly but its portable accross various implementations.
 
